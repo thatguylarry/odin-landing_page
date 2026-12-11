@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #F9FAF8;
+}
+
+a:hover {
+    text-decoration: none;
+    color: #00d5ff;
+}
+
+.Section {
+    width: auto;
+    display: flex;
+    margin: auto;
+    padding: 20px;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/* ------------------ Header Section ------------------ */
+
+.Hero {
+    background-color: #1F2937;
+    width: auto;
+    height: 555px;
+}
+
+.NavBar {
+    width: 950px;
+    margin-bottom: 100px;
+}
+
+.NavItems {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: #F9FAF8;
+    font-size: 18px;
+}
+
+.SiteLogo {
+    color: #F9FAF8;
+    font-size: 24px;
+}
+
+.Header {   
+    width: 950px;
+    display: flex;
+    margin: auto;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Header h1 {
+    margin: 0;
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.Header p {
+    margin: 15px 0;
+    font-size: 18px;
+    color: #F9FAF8;
+}
+
+.HeaderButton {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 8px;
+    width: 100px;
+    padding: 10px 20px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+.LeftContent, 
+.RightContent {
+    width: 480px;
+    height: 250px;   
+}
+
+
+.HeaderImage {
+    width: 480px;
+    height: 250px;
+}
+
+/* ------------------ Information Section ------------------ */
+
+.Information {
+    background-color: #F9FAF8;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 0 80px 0;
+}
+
+.Information h1 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-bottom: 50px;
+}
+
+.Information-block {
+    width: 950px;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    justify-content: center;
+    gap: 30px;
+}
+
+.InformationSlice {
+    width: 190px;
+    flex-direction: column;
+    text-align: center;
+    margin: 0;
+}
+
+.InfoSliceImage {
+    width: auto;
+    height: 170px;
+    border: 4px solid #3882F6;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.InformationSlice p {
+    margin-top: 0;
+    font-size: 22px;
+    color: #7e868d;
+}
+
+/* ------------------ Quote Section ------------------ */
+.Quote {
+    background-color: #E5E7EB;
+    flex-direction: column;
+    text-align: center;
+}
+
+.Quote-block {
+    width: 750px;
+    display: flex;
+    margin: 55px auto;
+    padding: 20px;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.Quote-block h1 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    text-align: left;
+}
+
+.Quote-block p {
+    font-size: 20px;
+    color: #1F2937;
+    font-weight: 800;
+    text-align: right;
+}
+
+/* ------------------ CTA Section ------------------ */
+
+.CTA {
+    background-color: #F9FAF8;
+}
+
+.CTA-block {
+    background-color: #3882F6;
+    height: 120px;
+    width: 950px;
+    display: flex;
+    margin: 75px auto;
+    padding: 20px;
+    flex-direction: row;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+.CTAInfo {
+    width: 950px;
+    display: flex;
+    margin: auto;
+    padding: 0 20px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.CTA-block h1{
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 0;
+}
+
+.CTA-block p{
+    color: #F9FAF8;
+    font-size: 18px;
+    font-weight: 200;
+}
+
+
+.CTAButton {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border: 3px solid #F9FAF8 ;
+    border-radius: 8px;
+    width: 100px;
+    padding: 10px 20px;
+    text-align: center;
+   
+}
+
+
+/* ------------------ Footer Section ------------------ */
+
+.Footer {
+    background-color: #1F2937;
+}
+
+.Footer-block {
+    width: 950px;
+    display: flex;
+    margin: auto;
+    padding: 10px;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Footer-block p {
+    font-size: 18px;
+    color: #F9FAF8;
+}
+
