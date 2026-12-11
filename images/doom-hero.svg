@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1F16"/>
+      <stop offset="100%" stop-color="#1E6B43"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D1D5DB"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="250" fill="url(#bg)" rx="8"/>
+  <circle cx="240" cy="125" r="95" fill="none" stroke="#34D399" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="240" cy="125" r="78" fill="none" stroke="#34D399" stroke-width="1" stroke-dasharray="6 4" stroke-opacity="0.5"/>
+  <!-- Hood -->
+  <path d="M240 28 C178 28 154 88 158 175 L190 212 L290 212 L322 175 C326 88 302 28 240 28 Z" fill="#14532D" stroke="#064E3B" stroke-width="3"/>
+  <!-- Mask -->
+  <path d="M240 58 C204 58 192 92 195 148 C198 182 218 202 240 202 C262 202 282 182 285 148 C288 92 276 58 240 58 Z" fill="url(#steel)" stroke="#374151" stroke-width="2.5"/>
+  <!-- Brow & Eyes -->
+  <path d="M204 106 L232 115 L206 122 Z" fill="#111827"/>
+  <path d="M276 106 L248 115 L274 122 Z" fill="#111827"/>
+  <ellipse cx="218" cy="115" rx="6" ry="3" fill="#34D399"/>
+  <ellipse cx="262" cy="115" rx="6" ry="3" fill="#34D399"/>
+  <!-- Mouth grille -->
+  <rect x="218" y="156" width="44" height="22" rx="4" fill="#374151"/>
+  <line x1="226" y1="156" x2="226" y2="178" stroke="#9CA3AF" stroke-width="2"/>
+  <line x1="235" y1="156" x2="235" y2="178" stroke="#9CA3AF" stroke-width="2"/>
+  <line x1="245" y1="156" x2="245" y2="178" stroke="#9CA3AF" stroke-width="2"/>
+  <line x1="254" y1="156" x2="254" y2="178" stroke="#9CA3AF" stroke-width="2"/>
+</svg>

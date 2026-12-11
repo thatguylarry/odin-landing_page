@@ -9,7 +9,7 @@ a {
 
 a:hover {
     text-decoration: none;
-    color: #00d5ff;
+    color: #6EE7B7;
 }
 
 .Section {
@@ -24,7 +24,7 @@ a:hover {
 /* ------------------ Header Section ------------------ */
 
 .Hero {
-    background-color: #1F2937;
+    background-color: #0F291E;
     width: auto;
     height: 555px;
 }
@@ -69,7 +69,7 @@ a:hover {
 }
 
 .HeaderButton {
-    background-color: #3882F6;
+    background-color: #1E6B43;
     color: #F9FAF8;
     border-radius: 8px;
     width: 100px;
@@ -102,7 +102,7 @@ a:hover {
 
 .Information h1 {
     font-size: 36px;
-    color: #1F2937;
+    color: #0F291E;
     font-weight: 900;
     margin-bottom: 50px;
 }
@@ -124,16 +124,16 @@ a:hover {
 }
 
 .InfoSliceImage {
-    width: auto;
+    width: 170px;
     height: 170px;
-    border: 4px solid #3882F6;
+    border: 4px solid #1E6B43;
     border-radius: 10px;
     margin-bottom: 5px;
 }
 
 .InformationSlice p {
     margin-top: 0;
-    font-size: 22px;
+    font-size: 16px;
     color: #7e868d;
 }
 
@@ -155,7 +155,7 @@ a:hover {
 
 .Quote-block h1 {
     font-size: 36px;
-    color: #1F2937;
+    color: #0F291E;
     font-weight: 300;
     font-style: italic;
     text-align: left;
@@ -163,7 +163,7 @@ a:hover {
 
 .Quote-block p {
     font-size: 20px;
-    color: #1F2937;
+    color: #0F291E;
     font-weight: 800;
     text-align: right;
 }
@@ -175,7 +175,7 @@ a:hover {
 }
 
 .CTA-block {
-    background-color: #3882F6;
+    background-color: #1E6B43;
     height: 120px;
     width: 950px;
     display: flex;
@@ -211,7 +211,7 @@ a:hover {
 
 
 .CTAButton {
-    background-color: #3882F6;
+    background-color: #1E6B43;
     color: #F9FAF8;
     border: 3px solid #F9FAF8 ;
     border-radius: 8px;
@@ -225,7 +225,7 @@ a:hover {
 /* ------------------ Footer Section ------------------ */
 
 .Footer {
-    background-color: #1F2937;
+    background-color: #0F291E;
 }
 
 .Footer-block {
